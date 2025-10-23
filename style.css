@@ -1,0 +1,60 @@
+
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+
+}
+
+/* pc */
+.button {
+  background-color: rgb(58, 27, 114);
+  color: white;
+  padding: 40px 50px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+/* Tablet */
+@media (max-width: 1023px) and (min-width: 481px) {
+  .nav {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+   
+  }
+
+  .button {
+    background-color: rgb(17, 17, 58);
+    font-size: 18px;
+    padding: 15px 25px;
+  }
+}
+
+/* Phone */
+@media (max-width: 480px) {
+  .nav {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .button {
+    background-color: rgb(209, 209, 192);
+    color: black;
+    font-size: 10px;
+    padding: 1px 5px;
+  }
+}
